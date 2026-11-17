@@ -126,6 +126,28 @@ export const works = [
     ratio: '4 / 3',
     tint: '#D8ECEC',
   },
+  {
+    id: 'stylexnea',
+    kind: 'web',
+    url: 'https://stylexnea.vercel.app',
+    title: 'Stylexnea',
+    tags: ['Fashion', 'E-commerce'],
+    blurb: 'A pink, pixel-art "dream closet" shop for a vintage and Y2K clothing brand, with a phone-first admin panel, order emails, Pathao courier hand-off and a fake-order risk check.',
+    cover: '/assets/covers/stylexnea.webp',
+    ratio: '32 / 25',
+    tint: '#F7D3E4',
+  },
+  {
+    id: 'projectbmdc',
+    kind: 'web',
+    url: 'https://www.projectbmdc.com',
+    title: 'Project BMDC',
+    tags: ['EdTech', 'Full-stack'],
+    blurb: 'Course platform for doctors preparing for the BMDC licensing exam: landing page, live classes, an MCQ practice and exam engine, notes, leaderboard and an admin panel.',
+    cover: '/assets/covers/projectbmdc.webp',
+    ratio: '32 / 25',
+    tint: '#0C3B30',
+  },
 ];
 
 export const brands = [
@@ -139,6 +161,8 @@ export const brands = [
   { name: 'Azeez' },
   { name: 'WhatsMyGrade' },
   { name: 'Kagoj' },
+  { name: 'Stylexnea' },
+  { name: 'Project BMDC' },
 ];
 
 export const contact = {
